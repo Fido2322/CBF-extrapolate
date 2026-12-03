@@ -1,0 +1,36 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "pitr.cbfextrapolate-port",
+	"name": "CBF Extrapolate (2.2091 port)",
+	"version": "v2.3.6",
+	"description": "Frame extrapolation for smoother rendering. Unofficial port of square3ang/CBFExtrapolate to GD 2.2091 / Geode 6.",
+	"dependencies": {
+		"syzzi.click_between_frames": {
+			"version": ">=v1.0.5",
+			"required": false
+		}
+	},
+	"tags": [
+		"gameplay",
+		"enhancement",
+		"cheat"
+	],
+	"links": {
+		"source": "https://github.com/square3ang/CBFExtrapolate"
+	},
+	"settings": {
+		"soft-toggle": {
+			"name": "Soft Toggle",
+			"description": "Disables CBF Extrapolate features.",
+			"type": "bool",
+			"default": false
+		}
+	},
+	"developers": [
+		"square3ang",
+		"Pitr (port)"
+	]
+}
